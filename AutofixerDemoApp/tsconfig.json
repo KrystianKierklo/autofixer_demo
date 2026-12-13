@@ -1,0 +1,21 @@
+{
+	"extends": "expo/tsconfig.base",
+	"compilerOptions": {
+		"strict": true,
+		"paths": {
+			"@/*": ["./src/*"],
+			"@/assets/*": ["./assets/*"],
+			"api/*": ["./src/api/*"],
+			"assets/*": ["./src/assets/*"],
+			"components/*": ["./src/components/*"],
+			"constants/*": ["./src/constants/*"],
+			"context/*": ["./src/context/*"],
+			"hooks/*": ["./src/hooks/*"],
+			"i18n": ["./src/i18n/index"],
+			"i18n/*": ["./src/i18n/*"],
+			"views/*": ["./src/views/*"],
+			"types/*": ["./src/types/*"]
+		}
+	},
+	"include": ["**/*.ts", "**/*.tsx", ".expo/types/**/*.ts", "expo-env.d.ts"]
+}

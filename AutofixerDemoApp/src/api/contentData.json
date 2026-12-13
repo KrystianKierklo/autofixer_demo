@@ -1,0 +1,322 @@
+{
+	"user_theme": "light",
+	"user_language": "pl",
+	"user_name": "Krystian Kierklo",
+	"user_cars": [
+		{
+			"id": "ac621661-8a07-4d3a-af1e-f1eb94652e19",
+			"brand": "Volkswagen",
+			"model": "Golf VII",
+			"engine_version": "1.4 TSI 125 KM",
+			"production_year": 2017,
+			"registration_number": "BAU 40529",
+			"imageUrl": "https://cdn.auto-swiat.pl/1/AuTk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iOTM4ZjE1ZmNkMjA5MjliY2MxYjdhMTdlMTM1NDJlNC5qcGVnkZMFzQdYzQTm3gACoTAHoTEE",
+			"statistics": {
+				"current_mileage": 160000,
+				"yearly_mileage": 8800,
+				"average_consumption": 7.1,
+				"fuel_cost": 6175,
+				"maintenance_cost": 1500,
+				"last_service_date": "2026-09-10",
+				"next_service_mileage": 165000,
+				"insurance_expiry_date": "2027-05-20"
+			},
+			"monthly_statistics": [
+				{
+					"month": "2026-01",
+					"mileage": 151850,
+					"average_consumption": 7.3,
+					"fuel_cost": 420,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-02",
+					"mileage": 152550,
+					"average_consumption": 7.4,
+					"fuel_cost": 465,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-03",
+					"mileage": 153300,
+					"average_consumption": 7.1,
+					"fuel_cost": 510,
+					"maintenance_cost": 250
+				},
+				{
+					"month": "2026-04",
+					"mileage": 154000,
+					"average_consumption": 6.8,
+					"fuel_cost": 480,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-05",
+					"mileage": 154750,
+					"average_consumption": 6.7,
+					"fuel_cost": 530,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-06",
+					"mileage": 155450,
+					"average_consumption": 6.9,
+					"fuel_cost": 560,
+					"maintenance_cost": 120
+				},
+				{
+					"month": "2026-07",
+					"mileage": 156300,
+					"average_consumption": 7.2,
+					"fuel_cost": 620,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-08",
+					"mileage": 157050,
+					"average_consumption": 7.0,
+					"fuel_cost": 580,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-09",
+					"mileage": 157700,
+					"average_consumption": 6.9,
+					"fuel_cost": 490,
+					"maintenance_cost": 450
+				},
+				{
+					"month": "2026-10",
+					"mileage": 158400,
+					"average_consumption": 7.1,
+					"fuel_cost": 510,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-11",
+					"mileage": 159050,
+					"average_consumption": 7.4,
+					"fuel_cost": 490,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-12",
+					"mileage": 160000,
+					"average_consumption": 7.4,
+					"fuel_cost": 520,
+					"maintenance_cost": 680
+				}
+			]
+		},
+		{
+			"id": "afa8b5e0-0009-4e1e-9a42-eb1294b869fa",
+			"brand": "BMW",
+			"model": "Seria 3 F30",
+			"engine_version": "320d 190 KM",
+			"production_year": 2018,
+			"registration_number": "WA 54321",
+			"imageUrl": "https://www.autocentrum.pl/ac-file/car-version/5cda91c057502ab3db450da7.jpg",
+			"statistics": {
+				"current_mileage": 98100,
+				"yearly_mileage": 9800,
+				"average_consumption": 5.8,
+				"fuel_cost": 5900,
+				"maintenance_cost": 2100,
+				"last_service_date": "2026-11-15",
+				"next_service_mileage": 103000,
+				"insurance_expiry_date": "2027-01-12"
+			},
+			"monthly_statistics": [
+				{
+					"month": "2026-01",
+					"mileage": 89000,
+					"average_consumption": 6.1,
+					"fuel_cost": 450,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-02",
+					"mileage": 89750,
+					"average_consumption": 6.2,
+					"fuel_cost": 470,
+					"maintenance_cost": 450
+				},
+				{
+					"month": "2026-03",
+					"mileage": 90550,
+					"average_consumption": 5.9,
+					"fuel_cost": 490,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-04",
+					"mileage": 91300,
+					"average_consumption": 5.6,
+					"fuel_cost": 480,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-05",
+					"mileage": 92100,
+					"average_consumption": 5.4,
+					"fuel_cost": 500,
+					"maintenance_cost": 300
+				},
+				{
+					"month": "2026-06",
+					"mileage": 92850,
+					"average_consumption": 5.5,
+					"fuel_cost": 510,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-07",
+					"mileage": 93700,
+					"average_consumption": 5.7,
+					"fuel_cost": 530,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-08",
+					"mileage": 94500,
+					"average_consumption": 5.6,
+					"fuel_cost": 520,
+					"maintenance_cost": 850
+				},
+				{
+					"month": "2026-09",
+					"mileage": 95250,
+					"average_consumption": 5.5,
+					"fuel_cost": 480,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-10",
+					"mileage": 96050,
+					"average_consumption": 5.7,
+					"fuel_cost": 490,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-11",
+					"mileage": 96800,
+					"average_consumption": 6.0,
+					"fuel_cost": 480,
+					"maintenance_cost": 500
+				},
+				{
+					"month": "2026-12",
+					"mileage": 98100,
+					"average_consumption": 6.4,
+					"fuel_cost": 500,
+					"maintenance_cost": 0
+				}
+			]
+		},
+		{
+			"id": "7c620cb7-e9cd-4c80-b7f0-f533d9e9ea31",
+			"brand": "Audi",
+			"model": "A4 B9",
+			"engine_version": "2.0 TFSI 190 KM",
+			"production_year": 2020,
+			"registration_number": "KR 98765",
+			"imageUrl": "https://cdn.galleries.smcloud.net/t/galleries/gf-zHhQ-nHhf-hhT8_audi-a4-b9-45-tfsi-quattro-lifting-2020-1920x1080-nocrop.jpg",
+			"statistics": {
+				"current_mileage": 51600,
+				"yearly_mileage": 10400,
+				"average_consumption": 8.1,
+				"fuel_cost": 7800,
+				"maintenance_cost": 1200,
+				"last_service_date": "2026-10-22",
+				"next_service_mileage": 52150,
+				"insurance_expiry_date": "2027-08-05"
+			},
+			"monthly_statistics": [
+				{
+					"month": "2026-01",
+					"mileage": 41950,
+					"average_consumption": 8.4,
+					"fuel_cost": 600,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-02",
+					"mileage": 42750,
+					"average_consumption": 8.5,
+					"fuel_cost": 620,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-03",
+					"mileage": 43600,
+					"average_consumption": 8.2,
+					"fuel_cost": 650,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-04",
+					"mileage": 44400,
+					"average_consumption": 7.9,
+					"fuel_cost": 630,
+					"maintenance_cost": 350
+				},
+				{
+					"month": "2026-05",
+					"mileage": 45250,
+					"average_consumption": 7.8,
+					"fuel_cost": 660,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-06",
+					"mileage": 46050,
+					"average_consumption": 7.9,
+					"fuel_cost": 670,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-07",
+					"mileage": 46950,
+					"average_consumption": 8.1,
+					"fuel_cost": 680,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-08",
+					"mileage": 47800,
+					"average_consumption": 8.0,
+					"fuel_cost": 660,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-09",
+					"mileage": 48600,
+					"average_consumption": 7.9,
+					"fuel_cost": 620,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-10",
+					"mileage": 49450,
+					"average_consumption": 8.1,
+					"fuel_cost": 650,
+					"maintenance_cost": 650
+				},
+				{
+					"month": "2026-11",
+					"mileage": 50250,
+					"average_consumption": 8.4,
+					"fuel_cost": 670,
+					"maintenance_cost": 0
+				},
+				{
+					"month": "2026-12",
+					"mileage": 51600,
+					"average_consumption": 8.0,
+					"fuel_cost": 690,
+					"maintenance_cost": 200
+				}
+			]
+		}
+	]
+}
